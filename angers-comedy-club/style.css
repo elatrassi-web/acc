@@ -1,0 +1,212 @@
+/*
+Theme Name: Angers Comedy Club
+Theme URI: https://angerscomedyclub.com
+Author: Jules
+Author URI: https://angerscomedyclub.com
+Description: A modern, custom, fluid WordPress theme for Angers Comedy Club. Built strictly with raw HTML/CSS/PHP and no third-party plugins.
+Version: 1.0.0
+Text Domain: angers-comedy-club
+*/
+
+/* --- CSS Variables & Color Palette --- */
+:root {
+  --color-dark-navy: #0a1128;
+  --color-bright-orange: #ff4500;
+  --color-light-blue: #e0f7fa;
+  --color-white: #ffffff;
+  --color-black: #111111;
+  --color-gray: #f4f4f4;
+  --color-dark-gray: #333333;
+
+  --font-primary: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-secondary: 'Georgia', serif;
+
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  --border-radius: 8px;
+}
+
+/* --- Base Reset & Typography --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-gray);
+  color: var(--color-dark-gray);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-dark-navy);
+}
+
+a {
+  color: var(--color-bright-orange);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-dark-navy);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Layout --- */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+}
+
+/* --- Button Styles --- */
+.btn {
+  display: inline-block;
+  background-color: var(--color-bright-orange);
+  color: var(--color-white);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--border-radius);
+  font-weight: bold;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--color-dark-navy);
+  color: var(--color-white);
+}
+
+/* --- Header Styling --- */
+.site-header {
+  background-color: var(--color-dark-navy);
+  color: var(--color-white);
+  padding: var(--spacing-sm) 0;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.site-title a {
+  color: var(--color-white);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.site-title a:hover {
+  color: var(--color-bright-orange);
+}
+
+.site-description {
+  font-size: 0.875rem;
+  color: var(--color-light-blue);
+}
+
+/* --- Navigation --- */
+.main-navigation ul {
+  list-style: none;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.main-navigation a {
+  color: var(--color-white);
+  font-weight: 600;
+  padding: 0.5rem;
+}
+
+.main-navigation a:hover {
+  color: var(--color-bright-orange);
+}
+
+/* --- Footer Styling --- */
+.site-footer {
+  background-color: var(--color-dark-navy);
+  color: var(--color-white);
+  padding: var(--spacing-md) 0 var(--spacing-sm);
+  margin-top: var(--spacing-lg);
+}
+
+.footer-widgets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.footer-widget h3 {
+  color: var(--color-bright-orange);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.25rem;
+}
+
+.footer-widget ul {
+  list-style: none;
+}
+
+.footer-widget a {
+  color: var(--color-light-blue);
+}
+
+.footer-widget a:hover {
+  color: var(--color-white);
+}
+
+.site-info {
+  text-align: center;
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.875rem;
+  color: var(--color-light-blue);
+}
+
+/* --- Main Layout Grid --- */
+.site-main {
+  min-height: calc(100vh - 200px); /* rough estimation */
+  padding: var(--spacing-md) 0;
+}
+
+/* --- Utility Classes --- */
+.text-center { text-align: center; }
+.mb-1 { margin-bottom: var(--spacing-xs); }
+.mb-2 { margin-bottom: var(--spacing-sm); }
+.mb-3 { margin-bottom: var(--spacing-md); }
+.mt-3 { margin-top: var(--spacing-md); }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-sm);
+  }
+
+  .main-navigation ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
